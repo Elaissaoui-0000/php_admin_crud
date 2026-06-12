@@ -1,0 +1,27 @@
+.title{
+    margin-top: 120px;
+    margin-right: 70px;
+    color: tomato;
+    font-weight: bold;
+    font-size: 50px;
+    text-align: center;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+    text-shadow: 0px 0px 10px rgba(0, 0, 0, 0.5);
+    -webkit-text-shadow: 0px 0px 10px rgba(0, 0, 0, 0.5);
+    -moz-text-shadow: 0px 0px 10px rgba(0, 0, 0, 0.5);
+    -o-text-shadow: 0px 0px 10px rgba(0, 0, 0, 0.5);
+    -ms-text-shadow: 0px 0px 10px rgba(0, 0, 0, 0.5);
+    text-shadow: 0px 0px 10px rgba(194, 11, 11, 0.5);
+}
+.ntn{
+    margin-top: -80px;
+    margin-left: 20px;
+    font-weight: bold;
+    font-size: 50px;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+    text-shadow: 0px 0px 10px rgba(0, 0, 0, 0.5);
+    -webkit-text-shadow: 0px 0px 10px rgba(0, 0, 0, 0.5);
+    -moz-text-shadow: 0px 0px 10px rgba(0, 0, 0, 0.5);
+}
